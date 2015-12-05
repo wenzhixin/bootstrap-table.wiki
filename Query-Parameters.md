@@ -1,1 +1,0 @@
-Documentation on different query parameters that can be used
