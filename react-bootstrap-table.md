@@ -1,1 +1,0 @@
-能不能自己写个react-bootstrap-table
