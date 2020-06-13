@@ -1,4 +1,3 @@
-## Online Editor explanation
 This wiki page explains how to use our [Online Editor](https://live.bootstrap-table.com/).   
 The Online Editor should be used for each issue and pull request!
 
