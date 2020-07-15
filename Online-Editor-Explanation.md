@@ -47,9 +47,9 @@ The basic template is:
 </table>
 
 <script>
-$(function () {
-  $('#table').bootstrapTable()
-})
+  $(function () {
+    $('#table').bootstrapTable()
+  })
 </script>
 ```
 
