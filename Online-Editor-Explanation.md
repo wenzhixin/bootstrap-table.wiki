@@ -2,6 +2,8 @@ This wiki page explains how to use our [Online Editor](https://live.bootstrap-ta
 
 The Online Editor should be used for each **issue** and **pull request**!
 
+![](https://live.bootstrap-table.com/images/bootstrap-table-live.png)
+
 ## How to log in
 
 The login is quite easy, just press the **Sign in with GitHub** button on the top right and login via GitHub.
