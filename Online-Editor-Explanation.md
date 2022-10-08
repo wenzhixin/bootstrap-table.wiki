@@ -1,4 +1,4 @@
-This wiki page explains how to use our [Online Editor](https://live.bootstrap-table.com/).
+This wiki page explains how to use our [Online Editor](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip).
 
 The Online Editor should be used for each **issue** and **pull request**!
 
